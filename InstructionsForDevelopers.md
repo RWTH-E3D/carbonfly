@@ -1,17 +1,19 @@
 # Instructions for Developers
 
 <!-- TOC -->
-* [Instructions for Developers](#instructions-for-developers)
-  * [Python library](#python-library)
-    * [Documentation](#documentation)
-    * [Structure](#structure)
-  * [Grasshopper toolbox](#grasshopper-toolbox)
-    * [Documentation](#documentation-1)
-    * [Structure](#structure-1)
-  * [FAQ](#faq)
-    * [Q1: Does Carbonfly support other OpenFOAM versions, such as v8, for use with urbanMicroclimateFoam?](#q1-does-carbonfly-support-other-openfoam-versions-such-as-v8-for-use-with-urbanmicroclimatefoam)
-    * [Q2: Why does Carbonfly use WSL instead of blueCFD-Core?](#q2-why-does-carbonfly-use-wsl-instead-of-bluecfd-core)
-    * [Q3: How can I add a new boundary condition in Carbonfly?](#q3-how-can-i-add-a-new-boundary-condition-in-carbonfly)
+- [Instructions for Developers](#instructions-for-developers)
+  - [Python library](#python-library)
+    - [Documentation](#documentation)
+    - [Structure](#structure)
+  - [Grasshopper toolbox](#grasshopper-toolbox)
+    - [Documentation](#documentation-1)
+    - [Structure](#structure-1)
+  - [FAQ](#faq)
+    - [Q1: Does Carbonfly support other OpenFOAM versions, such as v8, for use with urbanMicroclimateFoam?](#q1-does-carbonfly-support-other-openfoam-versions-such-as-v8-for-use-with-urbanmicroclimatefoam)
+    - [Q2: Why does Carbonfly use WSL instead of blueCFD-Core?](#q2-why-does-carbonfly-use-wsl-instead-of-bluecfd-core)
+    - [Q3: How can I add a new boundary condition in Carbonfly?](#q3-how-can-i-add-a-new-boundary-condition-in-carbonfly)
+    - [Q4: I'm using Rhino 8, but after installing Carbonfly, Grasshopper reports an error: "The User Object could not be created as the base type is missing".](#q4-im-using-rhino-8-but-after-installing-carbonfly-grasshopper-reports-an-error-the-user-object-could-not-be-created-as-the-base-type-is-missing)
+    - [Q5: How to perform simulations in newer versions of OpenFOAM?](#q5-how-to-perform-simulations-in-newer-versions-of-openfoam)
 <!-- TOC -->
 
 Carbonfly consists of two key components: 
